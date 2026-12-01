@@ -24,76 +24,6 @@
 
 ---
 
-## Projects
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/seventhaxisrobots/seventh-axis">Seventh Axis</a></b><br/>
-      <sub>Program robot arms in plain language</sub><br/>
-      <sub><a href="https://seventh-axis.vercel.app">live ↗</a></sub>
-    </td>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/zishaan1911/tiny-gpu">tiny-gpu</a></b><br/>
-      <sub>Verilog GPU on an iCE40 FPGA, with its own PCB</sub>
-    </td>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/zishaan1911/OpenRover">OpenRover</a></b><br/>
-      <sub>Simulation-first autonomous rover stack</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b><a href="https://github.com/zishaan1911/Kerrscope">Kerrscope</a></b><br/>
-      <sub>Real-time black hole ray tracer</sub><br/>
-      <sub><a href="https://zishaan1911.github.io/Kerrscope/">live ↗</a></sub>
-    </td>
-    <td valign="top">
-      <b><a href="https://github.com/zishaan1911/spillway">spillway</a></b><br/>
-      <sub>Fluid puzzle game on a from-scratch SPH sim</sub>
-    </td>
-    <td valign="top">
-      <b><a href="https://github.com/zishaan1911/afterburner">afterburner</a></b><br/>
-      <sub>3D fighter jet flight sim</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b><a href="https://github.com/zishaan1911/SmolGPT">SmolGPT</a></b><br/>
-      <sub>A GPT trained from scratch, runs in your browser</sub><br/>
-      <sub><a href="https://zishaan1911.github.io/SmolGPT/">live ↗</a></sub>
-    </td>
-    <td valign="top">
-      <b><a href="https://github.com/zishaan1911/Helmsman">Helmsman</a></b><br/>
-      <sub>AI-assisted GitOps deployments</sub><br/>
-      <sub><a href="https://zishaan1911.github.io/Helmsman/">docs ↗</a></sub>
-    </td>
-    <td valign="top">
-      <b><a href="https://github.com/zishaan1911/claude-parallel-agents">claude-parallel-agents</a></b><br/>
-      <sub>Run cheaper Claude models in parallel</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b><a href="https://github.com/zishaan1911/pitwall">pitwall</a></b><br/>
-      <sub>F1 race strategy analysis</sub><br/>
-      <sub><a href="https://zishaan1911.github.io/pitwall/">live ↗</a></sub>
-    </td>
-    <td valign="top">
-      <b><a href="https://github.com/zishaan1911/near-hackathon-2026">Silica Index</a></b><br/>
-      <sub>GPU compute futures on NEAR</sub><br/>
-      <sub><a href="https://silicaindex.vercel.app">live ↗</a></sub>
-    </td>
-    <td valign="top">
-      <b><a href="https://github.com/zishaan1911/GASX">GASX</a></b><br/>
-      <sub>🏆 MUBA Blockchain Hackathon finalist</sub><br/>
-      <sub><a href="https://gasx-ecru.vercel.app">live ↗</a></sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ## Open-Access Research
 
 *Mathematics & Theoretical Computer Science*
@@ -112,7 +42,7 @@
 
 <div align="center">
 
-  [![Tech Stack](https://i.icoziv.workers.dev/icons?i=cpp,py,ts,go,rust,java,react,laravel,opencv,postgresql,docker,kubernetes,aws,vercel,git,arch&theme=dark&perline=8)](https://github.com/thuongtruong109/icoziv)
+  [![Icoziv Skills](https://i.icoziv.workers.dev/icons?i=cpp,py,ts,go,rust,java,react,laravel,opencv,postgresql,docker,kubernetes,aws,vercel,git,arch,claudeai,openai,codex,cursor,ollama,huggingface,langchain,llamaindex,deepseek,pytorch,tensorflow,bun,deno,svelte,fastapi,flutter,kotlin,swift,supabase,prisma,graphql,nodejs,terraform,nextjs&theme=dark&perline=8)](https://github.com/thuongtruong109/icoziv)
 
 </div>
 
