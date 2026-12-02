@@ -42,7 +42,7 @@
 
 <div align="center">
 
-  [![Icoziv Skills](https://i.icoziv.workers.dev/icons?i=cpp,py,ts,go,rust,java,react,laravel,opencv,postgresql,docker,kubernetes,aws,vercel,git,arch,claudeai,openai,codex,cursor,ollama,huggingface,langchain,llamaindex,deepseek,pytorch,tensorflow,bun,deno,svelte,fastapi,flutter,kotlin,swift,supabase,prisma,graphql,nodejs,terraform,nextjs&theme=dark&perline=8)](https://github.com/thuongtruong109/icoziv)
+  [![Icoziv Skills](https://i.icoziv.workers.dev/icons?i=cpp,py,ts,go,rust,java,react,laravel,opencv,postgresql,docker,kubernetes,aws,vercel,git,arch,claudeai,antigravity,codex,cursor,ollama,huggingface,langchain,llamaindex,deepseek,pytorch,tensorflow,bun,deno,svelte,fastapi,flutter,kotlin,swift,supabase,prisma,graphql,nodejs,terraform,nextjs&theme=dark&perline=8)](https://github.com/thuongtruong109/icoziv)
 
 </div>
 
