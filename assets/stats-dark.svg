@@ -20,7 +20,7 @@
     </g>
     <g class="fade" style="animation-delay:45ms">
       <text x="391.5" y="30" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#8a8a8a">HOURS CODED</text>
-      <text x="389.5" y="76" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#f4f4f4">1,266</text>
+      <text x="389.5" y="76" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#f4f4f4">1,268</text>
     </g>
     <g class="fade" style="animation-delay:90ms">
       <text x="535.0" y="30" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#8a8a8a">LINES WRITTEN</text>
@@ -44,15 +44,15 @@
     </g>
     <g class="fade" style="animation-delay:315ms">
       <text x="678.5" y="126" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#8a8a8a">STARS</text>
-      <text x="676.5" y="172" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#f4f4f4">66</text>
+      <text x="676.5" y="172" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#f4f4f4">67</text>
     </g>
     <g class="fade" style="animation-delay:360ms">
       <text x="248.0" y="222" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#8a8a8a">MALAYSIA</text>
-      <text x="246.0" y="268" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#f4f4f4">#21</text>
+      <text x="246.0" y="268" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#f4f4f4">#13</text>
     </g>
     <g class="fade" style="animation-delay:405ms">
       <text x="391.5" y="222" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#8a8a8a">LEETCODE</text>
-      <text x="389.5" y="268" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#f4f4f4">#522k</text>
+      <text x="389.5" y="268" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#f4f4f4">#523k</text>
     </g>
     <g class="fade" style="animation-delay:450ms">
       <text x="535.0" y="222" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#8a8a8a">SOLVED</text>
