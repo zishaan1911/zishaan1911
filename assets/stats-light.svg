@@ -20,7 +20,7 @@
     </g>
     <g class="fade" style="animation-delay:45ms">
       <text x="391.5" y="30" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#77736b">HOURS CODED</text>
-      <text x="389.5" y="76" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#141414">1,466</text>
+      <text x="389.5" y="76" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#141414">1,468</text>
     </g>
     <g class="fade" style="animation-delay:90ms">
       <text x="535.0" y="30" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#77736b">LINES WRITTEN</text>
@@ -40,7 +40,7 @@
     </g>
     <g class="fade" style="animation-delay:270ms">
       <text x="535.0" y="126" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#77736b">PULL REQ.</text>
-      <text x="533.0" y="172" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#141414">36</text>
+      <text x="533.0" y="172" font-size="34" font-weight="800" letter-spacing="-1.2" fill="#141414">37</text>
     </g>
     <g class="fade" style="animation-delay:315ms">
       <text x="678.5" y="126" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#77736b">STARS</text>
