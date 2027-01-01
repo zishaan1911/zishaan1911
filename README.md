@@ -1,7 +1,7 @@
 <div align="center">
 
   [![committers.top badge](https://user-badge.committers.top/malaysia/zishaan1911.svg)](https://user-badge.committers.top/malaysia/zishaan1911)
-  [![Chess.com Rapid Peak](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Fzishaan0411%2Fstats&query=%24.chess_rapid.best.rating&label=Rapid%20Peak&logo=chess.com&logoColor=white&color=769656)](https://www.chess.com/member/zishaan0411)
+  [![Chess.com Rapid Peak](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Fzishaan1911%2Fstats&query=%24.chess_rapid.best.rating&label=Rapid%20Peak&logo=chess.com&logoColor=white&color=769656)](https://www.chess.com/member/zishaan1911)
 
   [![Portfolio](https://img.shields.io/badge/Portfolio-zishaan1911.github.io-181717?style=flat-square&logo=githubpages&logoColor=white)](https://zishaan1911.github.io/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-zishaan--ahmed-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/zishaan-ahmed)
